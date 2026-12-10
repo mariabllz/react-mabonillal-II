@@ -3,6 +3,7 @@ import Perfil from './components/Perfil.jsx';
 import SobreMi from './components/SobreMi.jsx';
 import Formacion from './components/Formacion.jsx';
 import Habilidades from './components/Habilidades.jsx';
+import Contacto from './components/Contacto.jsx';
 import Footer from './components/Footer.jsx';
 import './segundo-parcial.css';
 
@@ -17,6 +18,7 @@ export default function App() {
         <div className="col-12"><SobreMi /></div>
         <div className="col-12"><Formacion /></div>
         <div className="col-12"><Habilidades /></div>
+        <div className="col-12"><Contacto /></div>
       </main>
       <Footer />
     </div>
